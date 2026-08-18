@@ -1,0 +1,440 @@
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap");
+
+html {
+  overflow-y: scroll;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Gowun Dodum", sans-serif;
+  font-weight: 400;
+  color: #555;
+  background-color: #fffafb;
+}
+
+h1,
+h2,
+h3,
+.snb {
+  font-family: "Jua", sans-serif;
+  font-weight: 400;
+}
+
+a {
+  display: block;
+  width: fit-content;
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* /////// */
+/* 전체 */
+#wrap {
+  max-width: 1400px;
+  padding: 16px;
+  margin: auto;
+}
+
+/* 헤더 */
+header {
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 80px;
+}
+
+header .logo {
+  width: 200px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+header .logo h1,
+header .logo a {
+  width: 100%;
+}
+
+header .logo img {
+  width: 100%;
+}
+
+header .gnb ul {
+  display: flex;
+  gap: 40px;
+}
+
+header .gnb ul li {
+  font-size: 20px;
+}
+
+header .gnb ul li:hover{
+    color: #003586;
+    font-weight: 600;
+}
+
+header .ham {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+header .ham .ham_i {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header .ham .ham_i .line {
+  width: 100%;
+  height: 3px;
+  background-color: #555;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-size: clamp(18px, 4vw, 32px);
+  color: #003586;
+  font-weight: 400;
+}
+
+.snb {
+  width: fit-content;
+  margin: 48px auto;
+}
+
+.snb ul {
+  display: flex;
+  gap: 28px;
+}
+
+.snb ul li {
+  min-height: 40px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  font-size: clamp(14px, 2vw, 20px);
+  line-height: 1;
+  white-space: nowrap;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.4s;
+}
+
+.snb ul li:hover,
+.snb ul li.active {
+  background-color: #003586;
+  color: #fff;
+}
+
+.charList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.charCard {
+  border: 1px solid #ccc;
+  border-radius: 24px;
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #fff;
+  transition: 0.4s;
+}
+
+.charCard:hover {
+  transform: translateY(-8px);
+  border-color: #ff9db1;
+  box-shadow: 0 12px 28px rgba(255, 120, 144, 0.2);
+}
+
+.charImg {
+  position: relative;
+  aspect-ratio: 368 / 264;
+}
+
+.charImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  transition: 0.4s;
+}
+
+.charText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 4px;
+  text-align: center;
+}
+
+.charText h3 {
+  font-weight: 400;
+}
+
+.charText p {
+  font-weight: 600;
+  color: #ff607f;
+}
+
+.charText span {
+  font-weight: 400;
+  color: #666;
+  line-height: 1.6;
+}
+
+.hoverImg {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.charCard:hover .normalImg {
+  opacity: 0;
+}
+
+.charCard:hover .hoverImg {
+  opacity: 1;
+}
+
+/* 상세 화면 */
+.detail {
+  grid-column: 1 / -1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  margin-bottom: 80px;
+}
+
+.backBtn {
+  width: fit-content;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 20px;
+  background-color: #003586;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.backBtn:hover {
+  background-color: #ff7890;
+  transform: translateX(-4px);
+}
+
+.detailBox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #ffd1dc;
+  border-radius: 32px;
+  background-color: #fff7fa;
+  box-shadow: 0 14px 36px rgba(0, 53, 134, 0.12);
+}
+
+.detailImg {
+  overflow: hidden;
+  border-radius: 24px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 53, 134, 0.12);
+}
+
+.detailImg img {
+  width: 100%;
+  aspect-ratio: 368 / 264;
+  object-fit: cover;
+}
+
+.detailText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  padding: 28px;
+  border-radius: 24px;
+  background-color: #fff;
+  color: #333;
+  box-shadow: 0 8px 24px rgba(0, 53, 134, 0.12);
+}
+
+.cateBadge {
+  padding: 6px 14px;
+  border-radius: 16px;
+  background-color: #ffe0e8;
+  color: #d94b70;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.detailText h2 {
+  color: #003586;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.detailTag {
+  color: #ff607f;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.detailDesc {
+  color: #333;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 32px 16px;
+  background-color: #003586;
+  color: #fff;
+  text-align: center;
+  line-height: 1.8;
+}
+
+footer p {
+  font-family: "Jua", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+footer span {
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  #wrap {
+    padding: 24px;
+  }
+
+  header {
+    height: 56px;
+    margin-bottom: 48px;
+  }
+
+  header .logo {
+    width: 140px;
+    height: 100%;
+  }
+
+  header .gnb ul {
+    display: none;
+  }
+
+  header .ham {
+    display: block;
+  }
+
+  .snb ul {
+    gap: 16px;
+  }
+
+  .charList {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  /* 상세 화면 */
+  .detailBox {
+    width: 80%;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 32px;
+  }
+
+  .detailText h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 575px) {
+  #wrap {
+    padding: 16px;
+  }
+
+  header {
+    height: 40px;
+    margin-bottom: 32px;
+  }
+
+  header .logo {
+    width: 100px;
+    height: 100%;
+  }
+
+  header .ham {
+    width: 20px;
+    height: 18px;
+  }
+
+  header .ham .ham_i .line {
+    height: 2px;
+  }
+
+  .snb {
+    margin: 32px auto;
+  }
+
+  .snb ul {
+    gap: 8px;
+  }
+
+  .charList {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  footer {
+    margin-top: 48px;
+    padding: 24px 12px;
+  }
+}

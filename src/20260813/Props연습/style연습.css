@@ -1,0 +1,138 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+img{
+  display: block;
+  max-width: 100%;
+}
+
+/* 헤더 */
+header .noti{
+  width: 100%;
+  height: 30px;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header .noti span{
+  font-size: 12px;
+}
+
+header .header_i{
+  width: 100%;
+  height: 60px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+
+  position: relative;
+}
+header .header_i nav ul{
+  display: flex;
+  gap: 0 24px;
+}
+header .header_i nav ul li{
+  font-weight: 600;
+  font-size: 14px;
+}
+header .header_i .logo{
+  width: fit-content;
+  
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.h_section{
+  width: 100%;
+  height: 80vh;
+  min-height: 600px;
+  background-image: url("/img/Props_img/image.jpg");
+  background-size: cover;
+  margin-bottom: 10rem;
+}
+
+.new{
+  margin-bottom: 10rem;
+  padding: 0 16px;
+}
+.new .new_i{
+  max-width: 1600px;
+  margin: auto;
+}
+.new .new_i h2{
+  text-align: center;
+  margin-bottom: 80px;
+}
+.new .new_i .newItems{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 24px;
+}
+.new .new_i .newItems .item .imgBox{
+margin-bottom: 16px;
+}
+.new .new_i .newItems .item .itemText p{
+  text-align: center;
+  font-weight: 600;
+}
+.new .new_i .newItems .item .itemText .title{
+  margin-bottom: 4px;
+}
+.new .new_i .newItems .item .itemText .price{
+  font-size: 14px;
+}
+
+footer{
+  width: 100%;
+  padding: 4rem 16px;
+  background-color: #000;
+}
+
+footer .footer_i{
+  max-width: 1600px;
+  margin: auto;
+  height: 300px;
+  display: flex;
+  align-items: flex-end;
+}
+footer .footer_i .fnb{
+  width: 100%;
+  border-top: 1px solid #fff;
+  padding: 16px 0;
+}
+footer .footer_i .fnb ul{
+  display: flex;
+  gap: 0 24px;
+}
+footer .footer_i .fnb ul li{
+  color: #fff;
+  font-size: 14px;
+}
+
+@media screen and (max-width:1200px) {
+
+  header .header_i .logo{
+    position: static;
+    order: -1;
+  }
+
+  .new .new_i .newItems{
+    grid-template-columns: repeat(2,1fr);
+  }
+  .new .new_i .newItems .item .imgBox{
+    width: fit-content;
+    margin: auto;
+  }
+}

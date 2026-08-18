@@ -1,0 +1,26 @@
+ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.list{
+    display: flex;
+    gap: 0 24px;
+}
+
+.list li{
+    border: 1px solid #ccc;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.item{
+    border: 2px solid #ccc;
+    padding: 16px;
+}

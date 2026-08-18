@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 헤더 */
+header {
+  width: 100%;
+  height: 100px;
+  padding: 0 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  position: relative;
+}
+
+/* 헤더 공지 */
+.notice {
+  width: calc(100% + 32px);
+  height: 40px;
+
+  position: absolute;
+  top: 0;
+  left: -16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #212121;
+}
+
+.notice p {
+  color: white;
+}
+
+/* 헤더 이너 */
+.header_i {
+  width: 100%;
+  max-width: 1400px;
+  height: 60px;
+  margin: 40px auto 0;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  /* border-bottom: 1px solid #ccc; */
+}
+
+.header_i nav ul {
+  display: flex;
+  gap: 24px;
+}
+
+.header_i .logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+
+/* 섹션1 히어로 */
+#hero {
+  width: 100%;
+  height: calc(100vh - 100px);
+
+  background-image: url("/img/Props_img/image.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  margin-bottom: 200px;
+}
+
+/* 섹션2 뉴 */
+#new {
+  width: 100%;
+  padding: 0 16px;
+
+  margin-bottom: 300px;
+}
+
+.new_i {
+  max-width: 1400px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.new_i .allbox{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px 24px;
+}
+
+.new_i .allbox .box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24 0px;
+}
+
+.new_i .allbox .box:hover .imgbox{
+  overflow: hidden;
+}
+
+.new_i .allbox .box:hover .imgbox img{
+  scale: 1.1;
+}
+
+.new_i .allbox .box .text{
+    display: flex;
+    flex-direction: column;
+    gap: 16px 0;
+
+    text-align: center;
+}
+
+.new_i .allbox .box .text span{
+  font-weight: 600;
+}
+
+/* 푸터 */
+footer{
+  width: 100%;
+  height: 400px;
+  padding: 0 16px;
+
+  background-color: #212121;
+  color: white;
+}
+
+.footer_i{
+  max-width: 1400px;
+  height: 100%;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.footer_i ul{
+  padding: 40px 0;
+  display: flex;
+  gap: 24px;
+
+  border-top: 1px solid #fff;
+}
