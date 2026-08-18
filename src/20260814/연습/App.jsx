@@ -71,10 +71,7 @@ const Heart = ()=>{
     <>
     <h1>좋아요 : {heart ? '♥' : '♡' } / {num}</h1>
     <button type="button" onClick={push}>누르세요</button>
-    {
-      heart && <p>최고에요!</p>
-    }
-
+    { heart && <p>최고에요!</p>}
     </>
   );
 }
