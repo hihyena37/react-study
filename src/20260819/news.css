@@ -1,0 +1,59 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+
+  text-align: justify;
+  /* 문단 양끝을 일직선으로 맞춤 */
+  text-justify: inter-word;
+  /* 양끝 정렬 시 단어 사이의 간격을 조절 */
+  word-break: keep-all;
+  /* 한글 단어가 중간에서 끊기지 않고 통째로 줄바꿈 */
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/*  */
+h2 {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.allbox {
+  max-width: 1400px;
+  margin: 100px auto;
+
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 40px;
+
+  padding: 0 24px;
+}
+
+.box .imgbox {
+  width: 400px;
+}
+
+.box h3 {
+  margin: 32px 0;
+}
+
+.btnbox {
+  width: fit-content;
+  margin: 100px auto;
+
+  display: flex;
+  align-items: center;
+  gap: 0 24px;
+}
+
+.btnbox button {
+  padding: 6px 16px;
+}
