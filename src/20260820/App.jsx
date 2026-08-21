@@ -22,14 +22,18 @@ const App = () => {
       실행
       1. 라우터 라이브러리 설치
       npm install react-router-dom
+
       2. 기본설정 : BrowserRouter 앱 감싸기
       렌더링 되는 컴포넌트 url을 관리할 수 있도록 도와주는 컴포넌트
       제일 늦게 렌더링 되는 메인에
+      
       import { BrowsweRouter } from "react-router-dom"; 추가,
       <BrowsweRouter>
         <App />
       </BrowsweRouter>
+    
       브라우저라우터로 감싸기
+
       3. 라우팅 구현
       Routes > Route 설정
       url 경로에 따라 다른 컴포넌트 렌더링
